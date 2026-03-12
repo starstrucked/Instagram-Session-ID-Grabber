@@ -4,8 +4,8 @@ os.system('title  ')
 os.system('cls||clear')
 print(f"[*] Session ID Grabber")
 print("")
-username = input(f"[+] Enter Username: ")
-password = stdiomask.getpass(f"[+] Enter Password: ")
+username = input(f"[+] Enter Username: g___s_")
+password = stdiomask.getpass(f"[+] Enter Password: Gsardi.1204 ")
 headers = {
 
         "Host": "i.instagram.com",
@@ -43,3 +43,4 @@ else:
         quit()
 print(f"Session ID: {session_id}")
 input("")
+
